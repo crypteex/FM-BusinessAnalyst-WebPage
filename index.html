@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Farid Mehdiyev - Business Analyst</title>
+  <meta name="description" content="Frontend developer in Baku crafting fast, beautiful interfaces.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <!-- Background effects -->
+    <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+    <div class="orb orb-purple" aria-hidden="true"></div>
+    <div class="orb orb-lime" aria-hidden="true"></div>
+    <div class="grid-bg" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="header container">
+      <a href="#top" class="logo">FM<span class="accent"></span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section id="top" class="hero container">
+      <div class="badge rise"><span class="dot"></span>Baku, Azerbaijan</div>
+      <h1 class="rise" style="animation-delay:.1s">
+        I'm the Analyst.<br>
+        Building <span class="shine" id="word">bridges between IT and Business</span><span class="cursor">_</span>
+      </h1>
+      <p class="lead rise" style="animation-delay:.25s">
+        Translating complex business needs into clear, impactful solutions. Passionate about designing efficient processes, solving problems, and bridging the gap between business and technology      </p>
+      <div class="actions rise" style="animation-delay:.4s">
+        <a class="btn btn-primary" href="#projects">See my work
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#contact">Let's talk</a>
+      </div>
+    </section>
+
+    <!-- Ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track" id="ticker"></div>
+    </div>
+
+    <!-- About -->
+    <section id="about" class="section container split reveal">
+      <div class="section-head">
+        <p class="label">01 / About</p>
+        <h2>Who I am</h2>
+      </div>
+      <div class="section-body about">
+        <div class="about-text">
+          <p>Business Analyst by title, a detective by nature, and a professional translator between business people and developers. Turning “it should be simple” into 47 functional requirements. Breaking processes, fixing processes, and asking “But what happens if...?” since forever.</p>
+          <p>Part-time philosopher, but full-time question asker</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section container split reveal">
+      <div class="section-head">
+        <p class="label">02 / Experience</p>
+        <h2>Where I've been</h2>
+      </div>
+      <div class="section-body timeline">
+        <div class="row">
+          <p class="when">2025 — Now</p>
+          <div>
+            <h3>PASHA Bank · Junior Business Analyst</h3>
+            <p>Analyzing Oracle Flexcube core banking modules: payments, lending, deposits and customer data (CIF). Investigating production issues with Oracle SQL and PL/SQL, writing BRDs and TRDs with business and development teams, and supporting UAT and API integration testing (Postman, Swagger).</p>
+          </div>
+        </div>
+        <div class="row">
+          <p class="when">2025 · 3 months<br>Contract</p>
+          <div>
+            <h3>Agile Solutions · Business Analyst</h3>
+            <p>Gathered requirements and wrote BRDs and FRSs, ran agile ceremonies with PO, development and QA teams, and designed BPMN, ERD and UML diagrams that cut process ambiguity by 65%. Supported ERP, CRM and EDM rollouts that improved operational efficiency by 25%.</p>
+          </div>
+        </div>
+        <div class="row">
+          <p class="when">2024 — 2025<br>8 months</p>
+          <div>
+            <h3>LEG Group · Business Analyst</h3>
+            <p>Gathered requirements with stakeholders and external clients, mapped AS-IS processes in BPMN for the Business Process Optimization team, ran UAT, and helped optimize ERP integrations.</p>
+          </div>
+        </div>
+        <div class="row">
+          <p class="when">2020 — 2025</p>
+          <div>
+            <h3>ADA University · Bachelor's Degree</h3>
+            <p>Faculty of Information Technologies</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section container reveal">
+      <div class="section-head">
+        <p class="label">03 / Projects</p>
+        <h2>Selected work</h2>
+      </div>
+      <div class="cards">
+        <a class="card" href="#">
+          <div class="card-img grad-1">[Screenshot]</div>
+          <div class="card-body">
+            <p class="mono">Bachelor's project · Spring Boot · React</p>
+            <h3>MCQ – Auto Generated Tests ↗</h3>
+            <p>A platform that automates multiple-choice test creation for educational institutions. It simplifies test generation and management, gives admins and instructors flexible options, and makes academic assessment more efficient.</p>
+          </div>
+        </a>
+        <a class="card" href="#">
+          <div class="card-img grad-2">[Screenshot]</div>
+          <div class="card-body">
+            <p class="mono">[Next.js · Tailwind]</p>
+            <h3>[Project two] ↗</h3>
+            <p>[What it is, the problem it solves, and your role.]</p>
+          </div>
+        </a>
+        <a class="card" href="#">
+          <div class="card-img grad-3">[Screenshot]</div>
+          <div class="card-body">
+            <p class="mono">[Vue · Node.js]</p>
+            <h3>[Project three] ↗</h3>
+            <p>[What it is, the problem it solves, and your role.]</p>
+          </div>
+        </a>
+a      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section container split reveal">
+      <div class="section-head">
+        <p class="label">04 / Skills</p>
+        <h2>My toolkit</h2>
+      </div>
+      <div class="section-body chips">
+        <span class="chip">HTML</span>
+        <span class="chip">CSS</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">TypeScript</span>
+        <span class="chip">React</span>
+        <span class="chip">Next.js</span>
+        <span class="chip">Tailwind CSS</span>
+        <span class="chip">Git</span>
+        <span class="chip">Figma</span>
+        <span class="chip">Framer Motion</span>
+        <span class="chip">Responsive design</span>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <p class="label">05 / Contact</p>
+        <h2 class="huge">Let's build<br><span class="accent">something cool.</span></h2>
+        <a class="btn btn-white" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=farid.r.mehdiyev@gmail.com" target="_blank" rel="noopener">farid.r.mehdiyev@gmail.com →</a>
+        <footer class="footer">
+          <p>© <span id="year">2026</span> [Your Name] · Made in Baku</p>
+          <nav aria-label="Social links">
+            <a href="https://github.com/crypteex" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/farid-r-mehdiyev-4ba169220/" target="_blank" rel="noopener">LinkedIn</a>
+          </nav>
+        </footer>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
